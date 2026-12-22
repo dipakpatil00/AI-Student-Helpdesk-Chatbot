@@ -1,0 +1,5 @@
+AI Student Helpdesk Chatbot - Task Log
+Student: Dipak Nagraj Patil
+Enrollment No: 2024016420
+Phase 1: AI & Python Fundamentals Completed
+Status: TXT Read/Write/Append Verified

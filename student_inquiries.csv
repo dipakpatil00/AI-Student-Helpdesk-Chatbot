@@ -1,0 +1,11 @@
+Inquiry_ID,Student_Name,Category,Response_Time_Min,Satisfaction_Score,Resolved
+101,Aarav,Fees,4.0,4.5,Yes
+102,Priya,Courses,2.0,5.0,Yes
+103,Rohan,Admission,8.0,3.8,No
+104,Sneha,Timings,,4.2,Yes
+105,Karan,Certificates,5.0,,Yes
+106,Neha,Fees,6.0,4.0,Yes
+107,Dev,Courses,3.0,4.8,Yes
+108,Anjali,Admission,,3.5,No
+109,Vikram,Timings,4.0,4.6,Yes
+110,Pooja,Fees,7.0,4.1,Yes

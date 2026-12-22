@@ -1,0 +1,46 @@
+id,category,question,answer
+1,admission,How can I apply for admission to the academy?,"Visit our website or admissions desk, fill out the online application form, upload your ID and educational marksheet, and pay the registration fee."
+2,admission,What is the minimum eligibility for the AI & Python internship?,"Students currently pursuing BCA, BSc IT, BTech, MCA, or anyone with basic computer knowledge can apply."
+3,admission,Which documents are required during admission?,"You need a government photo ID (Aadhaar/PAN), your latest marksheet or college ID card, and a passport-size photograph."
+4,admission,Is there an entrance test for joining the academy?,No entrance test is required for beginner and foundational internship programs. Advanced tracks may include a short screening quiz.
+5,admission,Can I enroll in the internship while studying in college?,"Yes, the internship schedule is flexible and designed for college students alongside regular semesters."
+6,admission,How will I know my admission is confirmed?,"Once your application and verification are completed, you will receive an official welcome email with your batch details and task instructions."
+7,admission,Can I transfer my batch to a later month?,Batch transfers are permitted once before the first week ends by emailing the admissions coordinator.
+8,admission,Are working professionals allowed to join weekend batches?,"Yes, working professionals can enroll in weekend or self-paced tracks subject to seat availability."
+9,courses,Which technologies are covered in the AI Student Helpdesk Chatbot project?,"The project covers Python, Google Colab/VS Code, NumPy, Pandas, Matplotlib, Scikit-learn, NLP (TF-IDF & cosine similarity), and Streamlit."
+10,courses,Do you offer beginner-friendly Python courses?,"Yes, our Phase 1 modules start from scratch covering setup, variables, loops, functions, data structures, and file handling."
+11,courses,How long is the AI & Machine Learning internship program?,The structured internship track runs for 30 days with daily practical assignments and a final deployed project.
+12,courses,Will I build a real-world project during the course?,"Yes, by Day 30 every student builds, tests, deploys, and presents a working AI Student Helpdesk Chatbot."
+13,courses,Are course materials and practice notebooks provided?,"Yes, reference website links, curated YouTube tutorials, sample datasets, and task guidelines are provided for each phase."
+14,courses,Can I learn both Web Development and AI tracks together?,"We recommend completing one focused track at a time to ensure task quality, though you can enroll in another track next month."
+15,courses,Is Git and GitHub training included in the syllabus?,"Yes, Day 6 covers creating a GitHub account, setting up a repository, committing code, and uploading Python programs."
+16,courses,Will Deep Learning or Semantic Search be introduced?,"Yes, Phase 6 introduces AI embeddings and semantic search using Sentence Transformers as an upgrade over TF-IDF."
+17,courses,Do I need a high-end laptop or GPU for this course?,"No, a standard laptop with 8 GB RAM works well, and you can also run notebooks for free on Google Colab."
+18,courses,Does the curriculum cover data visualization?,"Yes, Day 9 focuses on creating bar charts, pie charts, and line graphs using Matplotlib in Python."
+19,fees,What is the fee structure for the 30-day internship program?,"Fees vary by program mode (self-paced, mentored, or offline batch). Please check your offer letter or email the accounts team for exact pricing."
+20,fees,Can I pay the course fee in installments?,"Yes, installment options are available for programs longer than 2 months. Contact the finance desk before enrollment."
+21,fees,Which payment methods are accepted by the academy?,"We accept UPI, debit/credit cards, net banking, and official bank transfers."
+22,fees,Is there any scholarship or student discount available?,Merit-based discounts and early-bird offers are announced periodically on our official portal and email newsletters.
+23,fees,How can I download my fee payment receipt?,Your GST-compliant payment receipt is emailed to your registered address within 24 hours of successful payment.
+24,fees,What is the refund policy if I withdraw from a batch?,Refund requests submitted before the batch starts are processed per the terms in your enrollment agreement; fees are generally non-refundable after Day 5.
+25,fees,Are there any extra charges for project evaluation or certificates?,No separate evaluation fee applies when included in your enrolled plan. Check your offer email for complete details.
+26,fees,Who should I contact if my UPI payment failed but money was deducted?,"Email your transaction ID, payment date, and registered name to the accounts desk; banks usually auto-reverse failed debits within 3 to 5 working days."
+27,timings,What are the academy helpdesk working hours?,"The student helpdesk operates Monday to Saturday, from 9:30 AM to 6:30 PM IST."
+28,timings,Is the academy open on Sundays and public holidays?,"Regular office operations remain closed on Sundays and national holidays, though students can submit online tasks via email anytime."
+29,timings,What is the daily deadline for internship task submissions?,"Tasks should be submitted individually by email within the deadline mentioned in your batch schedule, ideally before 11:59 PM IST on the due date."
+30,timings,Can I submit tasks late if I have college exams?,Inform the coordinator in advance with your exam schedule to request a reasonable extension.
+31,timings,How long does it take to get a response to a support email?,Most student queries receive a reply within 24 business hours during working days.
+32,timings,Are live doubt-clearing sessions held every week?,"Yes, mentor-led doubt-solving sessions are typically scheduled on weekends; invites are shared on email and student groups."
+33,timings,Can I complete tasks at night or early morning?,"Yes, the learning format is flexible so you can code and prepare submissions whenever suits you best."
+34,certificates,How do I earn my internship completion certificate?,Submit all 30 assigned tasks individually via email and present your final working AI Student Helpdesk Chatbot project.
+35,certificates,When will the internship certificate be issued?,Certificates are generally issued within 7 to 14 working days after final project evaluation and approval.
+36,certificates,Will the certificate include my name and enrollment number?,"Yes, certificates display your full name, enrollment number, internship track, duration, and completion date."
+37,certificates,In what format will I receive the certificate?,A digitally signed PDF certificate is sent to your registered email address so you can print it or share it on LinkedIn.
+38,certificates,What should I do if my name is misspelled on the certificate?,Reply immediately to the certificate email with your correct name and ID proof so our team can reissue a corrected copy.
+39,certificates,Can I verify my certificate online?,"Yes, each issued certificate carries a unique verification ID that employers or colleges can verify with the academy."
+40,certificates,Is a Letter of Recommendation (LOR) provided for top performers?,"Top-performing interns who submit high-quality, timely tasks and strong final demos may be eligible for a Letter of Recommendation."
+41,general,How should I submit each daily internship task?,Email each task individually to leafdrive23@gmail.com with the subject format: Internship Task [No] - [Full Name] - [Enrollment Number].
+42,general,Can I send all 30 tasks together in one single email?,"No, instructions strictly require submitting tasks one by one as you complete them, rather than waiting to send all tasks together."
+43,general,Should I keep a backup copy of all submitted work?,"Yes, always retain local copies and push your code to a GitHub repository for your portfolio and evaluation records."
+44,general,Do I need to mention my enrollment number in every email?,"Yes, every submission email must clearly mention your full name and enrollment number in both the subject line and email body."
+45,general,What if I get stuck on a Python error or Streamlit deployment issue?,"Review the official docs listed in the syllabus, debug the traceback carefully, or reach out during doubt-clearing sessions with your code snippet."
